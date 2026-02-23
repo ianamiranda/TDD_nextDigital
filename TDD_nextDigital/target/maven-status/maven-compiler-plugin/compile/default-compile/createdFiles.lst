@@ -1,0 +1,6 @@
+p3dev\tennis\RegularScorer.class
+p3dev\tennis\AdvantageScorer.class
+p3dev\tennis\DeuceScorer.class
+p3dev\tennis\IScorer.class
+p3dev\tennis\TennisGame.class
+p3dev\tennis\WinnerScorer.class

@@ -1,0 +1,4 @@
+-------------------------------------------------------------------------------
+Test set: p3dev.tennis.DeuceScorerTest
+-------------------------------------------------------------------------------
+Tests run: 5, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.020 s -- in p3dev.tennis.DeuceScorerTest
